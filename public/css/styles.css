@@ -768,6 +768,31 @@ img {
     padding: 64px 0;
   }
 
+  .container {
+    max-width: 760px;
+  }
+
+  .hero-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
   .feature-row {
     grid-template-columns: 1fr;
     gap: 32px;
