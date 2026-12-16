@@ -772,8 +772,12 @@ img {
   padding-top: 24px;
 }
 
-.modal, .modal-open {
-  visibility: hidden;
+.modal-open {
+  display: none;
+}
+
+.modal {
+  display: none;
 }
 
 @media (max-width: 768px) {
@@ -801,9 +805,86 @@ img {
     max-width: 760px;
   }
 
-  .hero-inner {
+  .modal-open {
+    display: block;
+    position: fixed;
+    right: 0;
+    top: 3%;
+    background-color: #1f1a17;
+    background: transparent;
+    border: none;
+    color: #b3261e;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .modal {
+    position: fixed;
+    right: 50%;
+    z-index: 11;
+  }
+
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: #5b524c;
+    z-index: 10;
+  }
+
+  .modal-links {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    list-style: none;
+    padding: 12px;
+  }
+
+  .modal-link {
+    padding: 36px;
+  }
+
+  .modal-links a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .modal-links a:hover,
+  .modal-links a[aria-current="page"] {
+    color: var(--orange-dark);
+  }
+
+  .modal-btn {
+    position: fixed;
+    right: 0;
+    top: 0;
+    cursor: pointer;
+    color: #1f1a17;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: underline;
+    background-color: transparent;
+    border: none;
+  }
+
+  .modal.is-open {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .btn {
+    font-size: 24px;
+    padding-bottom: 12p;
+  }
+
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
     justify-content: center;
     align-items: center;
     text-align: center;
@@ -869,17 +950,17 @@ img {
     cursor: pointer;
   }
 
+  .modal {
+    position: fixed;
+    right: 50%;
+    z-index: 11;
+  }
+
   .modal-overlay {
     position: fixed;
     inset: 0;
     background: #5b524c;
     z-index: 10;
-  }
-
-  .modal {
-    position: fixed;
-    right: 50%;
-    z-index: 11;
   }
 
   .modal-links {
@@ -940,13 +1021,13 @@ img {
   }
 
   .hero-image {
-    height: 200px;
-    width: 300px;
+    height: 300px;
+    width: 400px;
   }
 
   .hero-inner {
     display: flex;
-    flex-direction: column;
+    flex-direction: column-reverse;
     justify-content: center;
     align-items: center;
     text-align: center;
