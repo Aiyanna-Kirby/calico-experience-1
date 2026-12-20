@@ -920,6 +920,14 @@ img {
     align-items: center;
   }
 
+  .playbook-grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
   .feature-row {
     grid-template-columns: 1fr;
     gap: 32px;
