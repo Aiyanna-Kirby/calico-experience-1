@@ -737,6 +737,10 @@ img {
   margin: 0;
 }
 
+#month {
+  opacity: 0;
+}
+
 /* Footer */
 
 .site-footer {
