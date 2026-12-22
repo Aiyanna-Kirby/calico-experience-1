@@ -17,7 +17,7 @@ app.post("/contact", (req, res) => {
   const name = (req.body.name || "").trim();
   const email = (req.body.email || "").trim();
   const message = (req.body.message || "").trim();
-  const website = (req.body.message || "").trim();
+  const website = (req.body.website || "").trim();
 
   if (!name || !email || !message) {
     return res.status(400).json({
@@ -41,7 +41,6 @@ app.post("/contact", (req, res) => {
     return res.json({ ok: true });
   }
 
-  console.log("Sending to Support"); //Temp addition for testing//
   sendToSupport({ name, email, message });
   res.json({ ok: true });
 });
