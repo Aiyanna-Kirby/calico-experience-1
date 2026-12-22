@@ -737,8 +737,9 @@ img {
   margin: 0;
 }
 
-#month {
-  opacity: 0;
+.honeypot {
+  position: absolute;
+  left: -10000px;
 }
 
 /* Footer */
