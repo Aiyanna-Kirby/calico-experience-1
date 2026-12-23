@@ -737,6 +737,11 @@ img {
   margin: 0;
 }
 
+.honeypot {
+  position: absolute;
+  left: -10000px;
+}
+
 /* Footer */
 
 .site-footer {
